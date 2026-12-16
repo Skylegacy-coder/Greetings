@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\my pc\desktop\c_programming\greetings\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1797400531 source:c:\users\my pc\desktop\c_programming\greetings\trizza.c
+	<stdio.h>
+
